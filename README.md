@@ -38,7 +38,7 @@ Each scheme has a `v` flag:
 - Prototype only. It does not submit applications and is not legal advice.
 - Only 16 schemes are covered, and rules change.
 - Scheme names are in English. Hindi and Odia text has not been reviewed by a native speaker.
-- Nothing entered is stored. Text typed into is to be read and is not saved.
+- Nothing entered is stored. Text typed is to be read and is not saved.
 
 ## Next steps
 
