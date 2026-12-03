@@ -17,17 +17,6 @@ Many government schemes exist for farmers, students, elderly people and small sh
 - Gives one combined document checklist (copy or download).
 - Can read each question aloud and take spoken answers where the browser supports it.
 
-Eligibility is decided by the written rules in the code, not by a language model.
-
-## Extra features that need Claude
-
-When the page is opened inside Claude (claude.ai) as an artifact, two more features appear:
-
-- **Describe yourself:** type or speak a description and Claude fills in the answers it can.
-- **Ask a question:** Claude answers questions using only the matched scheme data.
-
-Outside Claude, for example on GitHub Pages, these two boxes are hidden and the rest of the app works as normal.
-
 ## Run it
 
 It is a single file with no build step and no dependencies.
@@ -49,7 +38,7 @@ Each scheme has a `v` flag:
 - Prototype only. It does not submit applications and is not legal advice.
 - Only 16 schemes are covered, and rules change.
 - Scheme names are in English. Hindi and Odia text has not been reviewed by a native speaker.
-- Nothing entered is stored. Text typed into the Claude-powered boxes is sent to Claude to be read and is not saved.
+- Nothing entered is stored. Text typed into is to be read and is not saved.
 
 ## Next steps
 
@@ -57,6 +46,7 @@ Each scheme has a `v` flag:
 - Add WhatsApp and phone-call access.
 - Add more schemes, state by state.
 - Pilot with a local help desk or NGO.
+- Adding Dependencies
 
 ## Docs
 
@@ -65,4 +55,4 @@ Each scheme has a `v` flag:
 
 ## Team
 
-[Name, role], [Name, role], [Name, role], [Name, role]
+Sabyasachi Mohanty (Team leader), Shubham Gupta, Ankush Biswas
